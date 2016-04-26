@@ -5,6 +5,6 @@ There is an experimental Command-Line UI available, or the program can be run wi
 Command-Line UI:
 ![Screenshot of the experimental User Interface](http://i.imgur.com/YJOZgJF.png)
 
-A Graphical User Interface (GUI) is currently being developed.  Below is a screenshot of the experimental GUI.
+A Graphical User Interface (GUI) is currently being developed.  You must build SafeTemp with gnuplot and gtk3 installed for the GUI option to work.  To start with a graphical interface, run ./tempsafe --use-gtk.  Below is a screenshot of the experimental GUI.
 
 ![Screenshot of the experimental Graphical User Interface](http://i.imgur.com/DxphowJ.png)
