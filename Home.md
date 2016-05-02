@@ -9,6 +9,6 @@ A Graphical User Interface (GUI) is currently being developed.  You must build S
 
 ![Screenshot of the experimental Graphical User Interface](http://i.imgur.com/DxphowJ.png)
 
-GUI Known Issues:
+#GUI Known Issues:
 -Sometimes re-sizing the window can cause a program crash.  This issue is related to GTK trying to parse the "preferred size" of the window.
 -GUI crashes at random intervals due to GTK's handling of multiple threads.  To fix this issue, I have to completely re-write the code such that GTK is the only main thread when --use-gtk is used.
