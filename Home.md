@@ -10,6 +10,7 @@ A Graphical User Interface (GUI) is currently being developed.  You must build S
 ![Screenshot of the experimental Graphical User Interface](http://i.imgur.com/DxphowJ.png)
 
 #GUI Known Issues:
--The window occasionally throws a warning regarding the window size.  This issue is related to GTK trying to parse the "preferred size" of the window.
+-GNUPLOT occasionally complains about the xrange of a plot ("Warning: empty x range [0:0], adjusting to [-1:1]
+"), however this only happens at program startup when there is only one data point to plot.
 
--The GTK interface WILL crash after running for a while and should not be currently relied on.  A fix is pending.
+-There is no control over how many data points are plotted on screen.  After a long time, the graph becomes crowded and un-readable.  This will be fixed in a future update.
