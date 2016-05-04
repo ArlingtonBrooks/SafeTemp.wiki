@@ -11,6 +11,6 @@ A Graphical User Interface (GUI) is currently being developed.  You must build S
 
 #GUI Known Issues:
 -GNUPLOT occasionally complains about the xrange of a plot ("Warning: empty x range [0:0], adjusting to [-1:1]
-"), however this only happens at program startup when there is only one data point to plot.
+"), however this only happens at program startup when there is only one time point to plot.
 
 -There is no control over how many data points are plotted on screen.  After a long time, the graph becomes crowded and un-readable.  This will be fixed in a future update.
