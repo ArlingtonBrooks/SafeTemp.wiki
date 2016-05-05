@@ -14,3 +14,5 @@ A Graphical User Interface (GUI) is currently being developed.  You must build S
 "), however this only happens at program startup when there is only one time point to plot.
 
 -There is no control over how many data points are plotted on screen.  After a long time, the graph becomes crowded and un-readable.  This will be fixed in a future update.
+
+-The "GtkBuilder" UI file will not install by default.  This will be fixed when the UI is in a usable state.
